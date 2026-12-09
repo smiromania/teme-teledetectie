@@ -6,3 +6,8 @@ __pycache__/
 data/raw/
 .DS_Store
 .work/
+lite/content/
+_site/
+dist/
+.jupyterlite.doit.db
+.cache/
