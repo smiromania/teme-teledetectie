@@ -21,12 +21,17 @@ Fourier–autocorelație, Bag of Words și LDA pe imagini Sentinel-2.
 Datele sunt incluse în repo. Pentru a le regenera: `uv run python scripts/download_data.py`
 (descarcă arhivele EuroSAT de pe Zenodo, ~2,1 GB, în `data/raw/`).
 
-## Rulare în browser (GitHub Codespaces)
+## Rulare în browser cu JupyterLab (GitHub Codespaces)
 
-Pe pagina repo-ului: **Code → Codespaces → Create codespace on main**. Mediul se instalează singur
-(Python 3.12, `uv sync`, extensiile Jupyter), în câteva minute la prima pornire. Apoi deschizi `notebooks/temaN.ipynb`,
-alegi kernelul `.venv` (Python 3.12) și rulezi. Codespace-ul este privat: îl vede doar contul care l-a creat.
-Oprește-l din **Code → Codespaces** când nu îl folosești, ca să nu consume din cota gratuită.
+1. O singură dată: în [setările Codespaces](https://github.com/settings/codespaces), la **Editor preference**, alege **JupyterLab**.
+   Fără această setare, codespace-ul se deschide în VS Code.
+2. Pornește un codespace: [codespaces.new/smiromania/teme-teledetectie](https://codespaces.new/smiromania/teme-teledetectie?ref=main),
+   sau **Code → Codespaces → Create codespace on main**. Prima pornire instalează mediul (`uv sync`) în câteva minute.
+   Un codespace deja creat se deschide în JupyterLab și din lista de la github.com/codespaces: **⋯ → Open in → JupyterLab**.
+3. În JupyterLab, deschide `notebooks/temaN.ipynb` și alege kernelul **Python 3.12 (tdt)**.
+
+Codespace-ul este privat: îl vede doar contul care l-a creat. Rulează pe 2 nuclee, iar cota gratuită a unui cont personal
+ajunge pentru ~60 de ore pe lună. Oprește-l când nu îl folosești.
 
 ## Rulare locală
 
