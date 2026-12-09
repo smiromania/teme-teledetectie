@@ -18,20 +18,17 @@ Fourier–autocorelație, Bag of Words și LDA pe imagini Sentinel-2.
 * `data/eurosat/rgb` — 100 de imagini 64×64 pentru fiecare dintre cele 10 clase EuroSAT (1000 în total).
 * `data/eurosat/ms` — 10 imagini pe clasă cu toate cele 13 benzi Sentinel-2.
 
+Conține date Copernicus Sentinel modificate (2025). EuroSAT este distribuit sub licența MIT.
+
 Datele sunt incluse în repo. Pentru a le regenera: `uv run python scripts/download_data.py`
 (descarcă arhivele EuroSAT de pe Zenodo, ~2,1 GB, în `data/raw/`).
 
-## Rulare în browser cu JupyterLab (GitHub Codespaces)
+## Rulare în browser
 
-1. O singură dată: în [setările Codespaces](https://github.com/settings/codespaces), la **Editor preference**, alege **JupyterLab**.
-   Fără această setare, codespace-ul se deschide în VS Code.
-2. Pornește un codespace: [codespaces.new/smiromania/teme-teledetectie](https://codespaces.new/smiromania/teme-teledetectie?ref=main),
-   sau **Code → Codespaces → Create codespace on main**. Prima pornire instalează mediul (`uv sync`) în câteva minute.
-   Un codespace deja creat se deschide în JupyterLab și din lista de la github.com/codespaces: **⋯ → Open in → JupyterLab**.
-3. În JupyterLab, deschide `notebooks/temaN.ipynb` și alege kernelul **Python 3.12 (tdt)**.
-
-Codespace-ul este privat: îl vede doar contul care l-a creat. Rulează pe 2 nuclee, iar cota gratuită a unui cont personal
-ajunge pentru ~60 de ore pe lună. Oprește-l când nu îl folosești.
+**https://smiromania.github.io/teme-teledetectie/** — JupyterLab care rulează Python direct în browser (JupyterLite, Pyodide),
+fără instalare și fără server. Deschide `temaN.ipynb` și rulează celulele în ordine. Prima celulă instalează pachetele (~1 minut).
+Experimentele grele folosesc parametri reduși, iar modificările se păstrează doar în browserul respectiv.
+Site-ul se reconstruiește automat la fiecare push pe `main` (`.github/workflows/pages.yml`).
 
 ## Rulare locală
 

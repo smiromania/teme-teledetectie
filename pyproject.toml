@@ -2,9 +2,6 @@
 name = "tdt"
 version = "0.1.0"
 description = "Teme: analiza texturii si clasificarea imaginilor satelitare"
-authors = [
-    { email = "45713280+smiromania@users.noreply.github.com" }
-]
 requires-python = ">=3.12"
 dependencies = [
     "jinja2>=3.1.6",
@@ -33,4 +30,9 @@ dev = [
     "mahotas>=1.4.19",
     "nbconvert>=7.17.2",
     "pytest>=9.2.0",
+]
+lite = [
+    "jupyter-server>=2.21.1",
+    "jupyterlite-core>=0.8.8",
+    "jupyterlite-pyodide-kernel>=0.8.8",
 ]
