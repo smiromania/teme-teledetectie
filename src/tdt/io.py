@@ -1,11 +1,13 @@
 """Incarcarea imaginilor folosite in teme."""
+import os
 from pathlib import Path
 
 import numpy as np
 import tifffile
 from PIL import Image
 
-DATA = Path(__file__).resolve().parents[2] / "data"
+# TDT_DATA permite datele in alt loc decat repo-ul (de exemplu in JupyterLite, unde pachetul e instalat ca wheel).
+DATA = Path(os.environ.get("TDT_DATA", Path(__file__).resolve().parents[2] / "data"))
 EUROSAT_CLASSES = (
     "AnnualCrop", "Forest", "HerbaceousVegetation", "Highway", "Industrial",
     "Pasture", "PermanentCrop", "Residential", "River", "SeaLake",
