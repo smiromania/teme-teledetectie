@@ -1,0 +1,36 @@
+[project]
+name = "tdt"
+version = "0.1.0"
+description = "Teme: analiza texturii si clasificarea imaginilor satelitare"
+authors = [
+    { email = "ionel.s@qadna.co" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jinja2>=3.1.6",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "pyproj>=3.8.0",
+    "pystac-client>=0.9.1",
+    "rasterio>=1.5.2",
+    "scikit-image>=0.26.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "tifffile>=2026.11.26",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "jupytext>=1.19.8",
+    "mahotas>=1.4.19",
+    "nbconvert>=7.17.2",
+    "pytest>=9.2.0",
+]
