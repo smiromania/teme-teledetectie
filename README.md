@@ -21,7 +21,14 @@ Fourier–autocorelație, Bag of Words și LDA pe imagini Sentinel-2.
 Datele sunt incluse în repo. Pentru a le regenera: `uv run python scripts/download_data.py`
 (descarcă arhivele EuroSAT de pe Zenodo, ~2,1 GB, în `data/raw/`).
 
-## Rulare
+## Rulare în browser (GitHub Codespaces)
+
+Pe pagina repo-ului: **Code → Codespaces → Create codespace on main**. Mediul se instalează singur
+(Python 3.12, `uv sync`, extensiile Jupyter), în câteva minute la prima pornire. Apoi deschizi `notebooks/temaN.ipynb`,
+alegi kernelul `.venv` (Python 3.12) și rulezi. Codespace-ul este privat: îl vede doar contul care l-a creat.
+Oprește-l din **Code → Codespaces** când nu îl folosești, ca să nu consume din cota gratuită.
+
+## Rulare locală
 
 ```bash
 uv sync
