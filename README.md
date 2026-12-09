@@ -18,6 +18,8 @@ Fourier–autocorelație, Bag of Words și LDA pe imagini Sentinel-2.
 * `data/eurosat/rgb` — 100 de imagini 64×64 pentru fiecare dintre cele 10 clase EuroSAT (1000 în total).
 * `data/eurosat/ms` — 10 imagini pe clasă cu toate cele 13 benzi Sentinel-2.
 
+Conține date Copernicus Sentinel modificate (2025). EuroSAT este distribuit sub licența MIT.
+
 Datele sunt incluse în repo. Pentru a le regenera: `uv run python scripts/download_data.py`
 (descarcă arhivele EuroSAT de pe Zenodo, ~2,1 GB, în `data/raw/`).
 
