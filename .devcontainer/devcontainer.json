@@ -8,7 +8,7 @@
   "containerEnv": {
     "UV_LINK_MODE": "copy"
   },
-  "postCreateCommand": "pip install --user uv && uv sync && .venv/bin/python -m ipykernel install --user --name tdt --display-name 'Python 3.12 (tdt)'",
+  "postCreateCommand": "sudo pip install -q uv jupyterlab && uv sync && .venv/bin/python -m ipykernel install --user --name tdt --display-name 'Python 3.12 (tdt)'",
   "customizations": {
     "codespaces": {
       "openFiles": [
@@ -25,8 +25,5 @@
         "jupyter.notebookFileRoot": "${workspaceFolder}/notebooks"
       }
     }
-  },
-  "remoteEnv": {
-    "PATH": "${containerWorkspaceFolder}/.venv/bin:${containerEnv:PATH}"
   }
 }
