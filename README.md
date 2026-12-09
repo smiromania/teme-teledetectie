@@ -23,6 +23,13 @@ Conține date Copernicus Sentinel modificate (2025). EuroSAT este distribuit sub
 Datele sunt incluse în repo. Pentru a le regenera: `uv run python scripts/download_data.py`
 (descarcă arhivele EuroSAT de pe Zenodo, ~2,1 GB, în `data/raw/`).
 
+## Rulare în browser
+
+**https://smiromania.github.io/teme-teledetectie/** — JupyterLab care rulează Python direct în browser (JupyterLite, Pyodide),
+fără instalare și fără server. Deschide `temaN.ipynb` și rulează celulele în ordine. Prima celulă instalează pachetele (~1 minut).
+Experimentele grele folosesc parametri reduși, iar modificările se păstrează doar în browserul respectiv.
+Site-ul se reconstruiește automat la fiecare push pe `main` (`.github/workflows/pages.yml`).
+
 ## Rulare locală
 
 ```bash
