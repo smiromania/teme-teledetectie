@@ -1,6 +1,6 @@
 # Teme - analiza texturii și clasificarea imaginilor satelitare
 
-Rezolvarea temelor 1–5: histograme și parametri Haralick, covarianță spațială, PCA, legătura
+Rezolvarea temelor 1-5: histograme și parametri Haralick, covarianță spațială, PCA, legătura
 Fourier–autocorelație, Bag of Words și LDA pe imagini Sentinel-2.
 
 | Temă | Conținut | Notebook |
