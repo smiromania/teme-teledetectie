@@ -2,9 +2,6 @@
 name = "tdt"
 version = "0.1.0"
 description = "Teme: analiza texturii si clasificarea imaginilor satelitare"
-authors = [
-    { email = "45713280+smiromania@users.noreply.github.com" }
-]
 requires-python = ">=3.12"
 dependencies = [
     "jinja2>=3.1.6",
